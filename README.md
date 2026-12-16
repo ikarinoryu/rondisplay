@@ -60,7 +60,7 @@ The desktop helper listens on the local computer. Keep it local and do not forwa
 
 [Build the Windows ZIP and USB loader](docs/BUILD.md) from the source distribution. The sample artwork is supplied in the portable ZIP. The standalone demo is linked separately.
 
-The `rondisplay-beambox-niji` repository includes USB and Bluetooth protocol documentation for developers building their own tools.
+The `rondisplay` repository includes USB and Bluetooth protocol documentation for developers building their own tools.
 
 - [USB communication](docs/USB.md) covers connection states, command fields and sector checks.
 - [Gallery and media formats](docs/GALLERY.md) explains how to read a saved image and interpret picture order, JPEGs and animations.
