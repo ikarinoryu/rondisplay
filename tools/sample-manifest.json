@@ -1,0 +1,242 @@
+[
+  {
+    "name": "gif-chibi-2.gif",
+    "crop": {
+      "src": "8f53d120bbef2cc23100474bdd8b358acbecd703",
+      "out": "6e9da9972e0eb5b1bf6ba2074fa8a26751d8469d",
+      "settings": {
+        "x": -2.8125,
+        "y": -5.625,
+        "z": 1.25,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": true
+    },
+    "original": "5c8b18a2d2e9dc81b8d9c56b90a915e0c6f736a128d14a3a33c647e74c69d138",
+    "preview": "1c9aed4e6dfa91762bee77e3316377e617b34f04a186419bd2040206784f815c"
+  },
+  {
+    "name": "gif-chibi-3b.gif",
+    "crop": {
+      "src": "73f81e4ad1741891a99bfa0343c29d2894f14ecf",
+      "out": "657934ea134b9eafe6aa207a7185f3aa4a1620a9",
+      "settings": {
+        "x": 2.8125,
+        "y": -1.40625,
+        "z": 1.1,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": true
+    },
+    "original": "5cc1139c7442daa4c3dcd910bc7429fd25cb04598b040c3f12368972b721793b",
+    "preview": "a03ac41f946d7846a3b00455f9cb2faf1a64d0b63c5f47a9db4661f99ad37239"
+  },
+  {
+    "name": "gif-chibi-1.gif",
+    "crop": {
+      "src": "284abd747a103efdbfb4a8783a8c3205ca894981",
+      "out": "da9d9eb6e7ee6b57d06f83f4b7303b13362fba02",
+      "settings": {
+        "x": 0,
+        "y": 0,
+        "z": 1.22,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": true
+    },
+    "original": "225706028508838663e75e203d728f11f5773823d1cd713f071eef772cdebce0",
+    "preview": "bf0485ded9580cadd0a811f34719ea250ff025a4f34d521ef616353cc79157ba"
+  },
+  {
+    "name": "Chibi 1.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "3b4996bec20f1d9c28ff0eea0bb2c5e0d71a1238",
+      "settings": {
+        "x": 364.21875,
+        "y": 361.40625,
+        "z": 3.06,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "c33ec336aabb2fb63228b29936462e84f9f096768533a2a4fcafbde1ad1fbd5d"
+  },
+  {
+    "name": "Chibi 2.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "c11366326780d70bdc3eabaf47e816eaaa099220",
+      "settings": {
+        "x": 1.40625,
+        "y": 360,
+        "z": 3.06,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "ba284c5eb55e5fe0d5a9af6398b732cf2f34be5987785ae10365b7465aac37cc"
+  },
+  {
+    "name": "Chibi 3.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "2ea7ccab0d713801abe5ecf8d7f01b5c1fdbea6f",
+      "settings": {
+        "x": -364.21875,
+        "y": 362.8125,
+        "z": 3.03,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "72ae9b9a9b220c2839fafd4bc3c21b62e683d7877c06438139bafea258a8942c"
+  },
+  {
+    "name": "Chibi 4.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "5e2621815be09f880859364c09ffc0409a68bdce",
+      "settings": {
+        "x": 360,
+        "y": -4.21875,
+        "z": 3.03,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "87c291eb4e83050f6a96abf6be4457cdc62fc84801bfa0295f402b8ede07c357"
+  },
+  {
+    "name": "Chibi 5.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "72bb89ed1ebce4b96c62c5d1802a58f9b5b6c650",
+      "settings": {
+        "x": 0,
+        "y": -5.625,
+        "z": 3.06,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "46d8240bf7a298dcc87070364e89e9b393580cb4c2a0d96ec1d98d575da9ac81"
+  },
+  {
+    "name": "Chibi 6.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "05b98a18d32eb829f78938758f4e39c791285186",
+      "settings": {
+        "x": -368.4375,
+        "y": -1.40625,
+        "z": 3.06,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "9ffd883723843fea40209f1742a748b519437b9dfb725198b1afe35ce916964b"
+  },
+  {
+    "name": "Chibi 7.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "25d0e310a2e8cc9d6df2294faf5b43ff3c55deff",
+      "settings": {
+        "x": 368.4375,
+        "y": -365.625,
+        "z": 3.06,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "bc1696b74fa772b73486afc5bfcdd310cca840229cfe9032ae3ad09a2765652f"
+  },
+  {
+    "name": "Chibi 8.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "ff1ed37c2fc54de30cb754e0f7f9bdeb37b1d5ed",
+      "settings": {
+        "x": 2.8125,
+        "y": -371.25,
+        "z": 3.06,
+        "bg": "#000000",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "25fcdf19e9faf44073ad95619b8b8e5c9f54ea419610456f18f640a6185e4fc2"
+  },
+  {
+    "name": "Chibi 9.png",
+    "crop": {
+      "src": "d3373914771129e6072145fbed9cae26ee079b89",
+      "out": "ce646a452793ef957abc1b8f5e541e1b10cf6f26",
+      "settings": {
+        "x": -360,
+        "y": -357.1875,
+        "z": 2.97,
+        "bg": "#fe593d",
+        "q": 90,
+        "px": 0,
+        "pxm": "palette"
+      },
+      "v": 2,
+      "anim": false
+    },
+    "original": "71b24547fee4d4d95e233b049e503391a501b7092ae5880aaab7e36c264269b3",
+    "preview": "bbee38291960dec9c8242631476d78c426b2648b99a886fabf09488a6dc3d57c"
+  }
+]

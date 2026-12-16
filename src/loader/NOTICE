@@ -1,0 +1,46 @@
+RONDIS loader v08 — third-party notices
+======================================
+RONDIS original wrapper/host/test/build sources: MIT, Copyright (c) 2026
+RONDIS loader contributors. See LICENSE-MIT-v08.txt.
+
+JieLi-Tech fw-Bootloader — Apache License 2.0
+  https://github.com/Jieli-Tech/fw-Bootloader
+  https://github.com/Jieli-Tech/fw-Bootloader/blob/main/user_boot/include_lib/liba/br28/uboot.a
+  https://github.com/Jieli-Tech/fw-Bootloader/blob/main/user_boot/cpu/br28/output/maskrom_stubs.ld
+  https://github.com/Jieli-Tech/fw-Bootloader/blob/main/user_boot/include_lib/drivers/norflash/norflash.h
+  https://github.com/Jieli-Tech/fw-Bootloader/blob/main/user_boot/app/src/main.c
+  https://github.com/Jieli-Tech/fw-Bootloader/blob/main/user_boot/app/src/user.c
+  The archive uboot-v08.a and maskrom-stubs-v08.ld are unmodified.
+  The SDK reference files main-v08.c, user-v08.c and norflash-v08.h are
+  unchanged upstream bytes with versioned names; they are not compiled.
+  SDK NOR declarations and ROM address constants are adapted in
+  sdk-nor-v08.h and sdk-rom-v08.ld. The SDK archive's selected code is
+  statically linked into stages B/C/D. See LICENSE-APACHE-v08.txt.
+  The repository tree used in the original audit had no NOTICE file.
+  The separate SDK implementation sources inside the prebuilt archive
+  were not published in the audited repository and are not supplied here.
+
+Andrey Grigoryev (kagaimiq), jl-uboot-tool — MIT
+  https://github.com/kagaimiq/jl-uboot-tool/blob/main/jltech/cipher.py
+  https://github.com/kagaimiq/jl-uboot-tool/blob/main/jltech/crc.py
+  https://github.com/kagaimiq/jl-uboot-tool/blob/main/LICENSE
+  Copyright (c) 2023 Andrey Grigoryev (kagaimiq).
+  The host's MengLi cipher is adapted from this public source.
+  Protocol, chip quirk and usage references are listed in PROVENANCE.md.
+  The original MIT license is provided in LICENSE-kagaimiq-MIT-v08.txt.
+  No existing USB RAM loader binary from that project is included or used.
+
+Build/documentation-only dependencies (not redistributed):
+  pi32v2 LLVM 23.1.7-3, Apache-2.0 with LLVM exceptions:
+  https://github.com/jvitkauskas/pi32v2-llvm
+  Public pi32v2-isa documentation (CC0, as specified for the project):
+  https://github.com/jvitkauskas/pi32v2-isa
+  Microsoft Windows SCSI documentation, reference only:
+  https://learn.microsoft.com/en-us/windows-hardware/drivers/ddi/ntddscsi/
+  Python standard library (runtime dependency, not bundled):
+  https://docs.python.org/3/license.html
+
+v08: wdt-v08.h is an unchanged public Apache-2.0 SDK header:
+https://github.com/Jieli-Tech/fw-Bootloader/blob/main/user_boot/include_lib/cpu/br28/wdt.h
+Windows SetupAPI documentation reference only:
+https://learn.microsoft.com/en-us/windows/win32/api/setupapi/

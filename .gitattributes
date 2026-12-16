@@ -1,0 +1,6 @@
+* text=auto eol=lf
+src/system/web/index.html -text
+src/system/app/*.py -text
+src/RONDISPLAY.bat -text
+*.svg -text
+src/system/app/LICENSE-jl-uboot-tool.txt -text

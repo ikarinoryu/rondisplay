@@ -1,0 +1,44 @@
+# Local secrets and personal settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+.claude/
+.codex/
+.gpt/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Device reads, local state, personal media and backups
+*.bin
+*.readback
+*.dump
+*.img
+*.bak
+*.zip
+*.7z
+*.apk
+*.xapk
+**/system/data/
+**/system/backups/
+**/system/originals/
+**/system/removed/
+images/
+backups/
+dumps/
+
+# Generated Python files, environments and build outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+**/system/python/
+build/
+dist/
